@@ -1,0 +1,16 @@
+const supplier: {
+  products: { ... 4 more }[];
+  id: string;
+  userId: string;
+  businessName: string;
+  address: string;
+  phone: string;
+  approved: boolean;
+  commissionRate: number;
+  totalSales: Decimal;
+  totalCommission: Decimal;
+  pendingPayout: Decimal;
+  lastPayoutDate: Date | null;
+  createdAt: Date;
+  updatedAt: Date;
+}
